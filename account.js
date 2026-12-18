@@ -1,7 +1,7 @@
 // =======================================================
 // EmamBoss Top up 
 // =======================================================
-var website_name = "EmamBoss Top up 
+var website_name = "EmamBoss Top up";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
