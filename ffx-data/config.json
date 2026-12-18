@@ -2,7 +2,20 @@
   "logo": null,
   "ffBanner": null,
   "banners": null,
-  "quick": null,
+  "quick": [
+    {
+      "label": "Telegram",
+      "url": ""
+    },
+    {
+      "label": "Join Group",
+      "url": ""
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/@emamboss-2.0?si=YLDRC3zBuu61Aqq5"
+    }
+  ],
   "images": null,
   "prod": null,
   "texts": {
