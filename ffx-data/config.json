@@ -16,7 +16,9 @@
       "url": "https://youtube.com/@emamboss-2.0?si=YLDRC3zBuu61Aqq5"
     }
   ],
-  "images": null,
+  "images": {
+    "wm": "img-wm-1797704206631.png"
+  },
   "prod": {
     "ff": {
       "packages": [
